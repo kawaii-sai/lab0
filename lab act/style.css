@@ -1,0 +1,128 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+
+.container {
+  background: #f7f9fc;
+  padding: 25px;
+  border-radius: 15px;
+  width: 520px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2d6cdf;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  background-color: #1e7f5c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  opacity: 0.85;
+}
+
+/* ============================= */
+/* LIST STYLING */
+/* ============================= */
+
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: #e9eef5;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ============================= */
+/* BUTTON GROUP */
+/* ============================= */
+
+.btn-group button {
+  margin-left: 6px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s;
+}
+
+.btn-group button:hover {
+  opacity: 0.85;
+}
+
+/* ============================= */
+/* BUTTON COLORS */
+/* ============================= */
+
+.present-btn {
+  background-color: #2d6cdf; /* BLUE */
+}
+
+.absent-btn {
+  background-color: #f4a300; /* GOLD */
+}
+
+.remove-btn {
+  background-color: #e03131; /* RED */
+}
+
+/* ============================= */
+/* STATUS TEXT */
+/* ============================= */
+
+.present {
+  color: #2d6cdf;
+  font-weight: bold;
+}
+
+.absent {
+  color: #f4a300;
+  font-weight: bold;
+}
